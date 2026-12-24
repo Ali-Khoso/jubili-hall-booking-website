@@ -30,24 +30,43 @@ Supabase Auth login.
 - Accounts (Chart of Accounts, Journal, Trial Balance, Ledgers)
 - Inventory · Finance Vouchers · Financial Reports · Staff & Payroll
 
-## Develop
+## Download the project
 
-Requires **Node.js 18+**.
+**Clone it with Git:**
 
 ```bash
-cd project
-npm install
-npm run dev         # http://localhost:5173
-npm run typecheck
-npm run build
+git clone https://github.com/Ali-Khoso/jubili-hall-booking-website.git
+cd jubili-hall-booking-website
 ```
 
-`.env`:
+**Or download it without Git:** click the green **Code** button at the top of this page, choose **Download ZIP**, extract it and open the `jubili-hall-booking-website-main` folder.
 
-```
-VITE_SUPABASE_URL=...
-VITE_SUPABASE_ANON_KEY=...
-```
+
+## Run it
+
+You need **Node.js 20.19 or newer** and a free [Supabase](https://supabase.com) project.
+
+1. Install the packages, inside the project folder:
+
+   ```bash
+   npm install
+   ```
+
+2. Create a file named `.env` in the same folder, with the values from your Supabase project's API settings:
+
+   ```
+   VITE_SUPABASE_URL=https://YOUR_PROJECT.supabase.co
+   VITE_SUPABASE_ANON_KEY=YOUR_ANON_KEY
+   ```
+
+3. In the Supabase **SQL Editor**, run `supabase/SETUP_FRESH_DATABASE.sql`, then create your admin account as shown in [SETUP.md](SETUP.md).
+4. Start the app and open http://localhost:5173:
+
+   ```bash
+   npm run dev
+   ```
+
+Other commands: `npm run typecheck` and `npm run build`.
 
 ## First-time setup
 
